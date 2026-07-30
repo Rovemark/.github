@@ -4,7 +4,7 @@
 
 **AI services for companies that want to move faster — without giving up control.**
 
-[Platform](https://rovemark.com) · [Explore services](https://rovemark.com/en) · [Public technologies](https://github.com/Rovemark) · [Talk to us](mailto:hello@rovemark.com)
+[Platform](https://rovemark.co) · [Explore services](https://rovemark.co/en) · [Public technologies](https://github.com/Rovemark) · [Talk to us](mailto:hello@rovemark.com)
 
 </div>
 
@@ -31,19 +31,19 @@ Rovemark turns AI into services teams can actually operate: visibility intellige
     <td width="50%" valign="top">
       <h3>01 · AI Visibility</h3>
       <p>Understand and improve how a brand appears in AI answers across ChatGPT, Gemini and Perplexity.</p>
-      <a href="https://rovemark.com/en/aeo-geo">Explore AI Visibility →</a>
+      <a href="https://rovemark.co/en/aeo-geo">Explore AI Visibility →</a>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Oracle</h3>
       <p>Simulate how messages, products and decisions travel through audiences before they become consensus.</p>
-      <a href="https://rovemark.com/en/oracle">Explore Oracle →</a>
+      <a href="https://rovemark.co/en/oracle">Explore Oracle →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 · Collection</h3>
       <p>Turn websites and external sources into structured, monitored data that can support decisions and services.</p>
-      <a href="https://rovemark.com/en/collection">Explore Collection →</a>
+      <a href="https://rovemark.co/en/collection">Explore Collection →</a>
     </td>
     <td width="50%" valign="top">
       <h3>04 · LogicaOS</h3>
@@ -57,9 +57,9 @@ Rovemark turns AI into services teams can actually operate: visibility intellige
 
 | Your starting point | A better first conversation |
 | --- | --- |
-| Your brand needs to show up well in AI answers | [AI Visibility](https://rovemark.com/en/aeo-geo) |
-| You need structured data from external sources | [Collection](https://rovemark.com/en/collection) |
-| A message, positioning or product needs stress-testing | [Oracle](https://rovemark.com/en/oracle) |
+| Your brand needs to show up well in AI answers | [AI Visibility](https://rovemark.co/en/aeo-geo) |
+| You need structured data from external sources | [Collection](https://rovemark.co/en/collection) |
+| A message, positioning or product needs stress-testing | [Oracle](https://rovemark.co/en/oracle) |
 | Your company needs governed agents and deep integration | [LogicaOS](https://logicaos.com) |
 | You want to inspect the technology layer | [Public technologies](#public-technologies) |
 
@@ -113,7 +113,7 @@ Open technology strengthens the technical foundation where transparency and audi
 | You are here to… | Look for… |
 | --- | --- |
 | Understand a public building block | Its repository README, license and architecture notes. |
-| Evaluate the commercial platform | [rovemark.com](https://rovemark.com) and the relevant service page. |
+| Evaluate the commercial platform | [rovemark.co](https://rovemark.co) and the relevant service page. |
 | Report an issue in a public project | The repository’s Issues tab, with a minimal reproducible example. |
 | Propose an improvement | A focused pull request with context, tests where applicable and no unrelated formatting changes. |
 | Discuss enterprise architecture | [Contact Rovemark](mailto:hello@rovemark.com) rather than opening a public issue. |
@@ -128,7 +128,7 @@ For security-sensitive reports, integrations involving customer data or requests
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>Use the platform</strong><br /><br />Start with the services your team needs today, in one operating environment.<br /><br /><a href="https://rovemark.com">Visit Rovemark →</a></td>
+    <td width="50%" valign="top"><strong>Use the platform</strong><br /><br />Start with the services your team needs today, in one operating environment.<br /><br /><a href="https://rovemark.co">Visit Rovemark →</a></td>
     <td width="50%" valign="top"><strong>Design an enterprise deployment</strong><br /><br />For deep integration, dedicated infrastructure or LogicaOS, start with an architecture conversation.<br /><br /><a href="mailto:hello@rovemark.com">Talk to the team →</a></td>
   </tr>
 </table>
