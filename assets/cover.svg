@@ -1,0 +1,15 @@
+<svg width="1600" height="640" viewBox="0 0 1600 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="640" fill="#111318"/>
+  <rect x="0" y="0" width="1600" height="640" fill="url(#g)" opacity=".42"/>
+  <path d="M0 503H694L813 384H1600" stroke="#3455E8" stroke-opacity=".55"/>
+  <path d="M0 565H757L900 422H1600" stroke="#F4F1EA" stroke-opacity=".18"/>
+  <path d="M1068 0V640M1212 0V640M1356 0V640M1500 0V640" stroke="#F4F1EA" stroke-opacity=".08"/>
+  <rect x="1068" y="91" width="288" height="288" rx="8" stroke="#F4F1EA" stroke-opacity=".16"/>
+  <rect x="1212" y="235" width="288" height="288" rx="8" stroke="#3455E8" stroke-opacity=".62"/>
+  <circle cx="1212" cy="235" r="8" fill="#3455E8"/>
+  <circle cx="1356" cy="379" r="8" fill="#F4F1EA"/>
+  <text x="96" y="248" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-4">ROVEMARK</text>
+  <text x="101" y="297" fill="#AEBBFF" font-family="monospace" font-size="18" letter-spacing="4">SOVEREIGN AI INFRASTRUCTURE</text>
+  <text x="100" y="510" fill="#F4F1EA" fill-opacity=".56" font-family="monospace" font-size="14" letter-spacing="2">MANAGED FOR MOMENTUM / DESIGNED FOR OWNERSHIP</text>
+  <defs><linearGradient id="g" x1="188" y1="72" x2="1390" y2="595" gradientUnits="userSpaceOnUse"><stop stop-color="#3455E8" stop-opacity=".36"/><stop offset=".52" stop-color="#111318" stop-opacity="0"/><stop offset="1" stop-color="#3455E8" stop-opacity=".18"/></linearGradient></defs>
+</svg>
