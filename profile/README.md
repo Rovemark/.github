@@ -4,6 +4,10 @@
 
 <br />
 
+<img src="../assets/rovemark-logo.svg" alt="Rovemark" width="320" />
+
+<br />
+
 **AI services for companies that want to move faster — without giving up control.**
 
 [Platform](https://rovemark.com) · [Explore services](https://rovemark.com/en) · [Public technologies](https://github.com/Rovemark) · [Talk to us](mailto:hello@rovemark.com)

@@ -8,8 +8,8 @@
   <rect x="1212" y="235" width="288" height="288" rx="8" stroke="#3455E8" stroke-opacity=".62"/>
   <circle cx="1212" cy="235" r="8" fill="#3455E8"/>
   <circle cx="1356" cy="379" r="8" fill="#F4F1EA"/>
-  <text x="96" y="248" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-4">ROVEMARK</text>
-  <text x="101" y="297" fill="#AEBBFF" font-family="monospace" font-size="18" letter-spacing="4">SOVEREIGN AI INFRASTRUCTURE</text>
+  <image href="rovemark-logo-white.svg" x="96" y="132" width="650" height="149" preserveAspectRatio="xMinYMid meet"/>
+  <text x="101" y="326" fill="#AEBBFF" font-family="monospace" font-size="18" letter-spacing="4">SOVEREIGN AI INFRASTRUCTURE</text>
   <text x="100" y="510" fill="#F4F1EA" fill-opacity=".56" font-family="monospace" font-size="14" letter-spacing="2">MANAGED FOR MOMENTUM / DESIGNED FOR OWNERSHIP</text>
   <defs><linearGradient id="g" x1="188" y1="72" x2="1390" y2="595" gradientUnits="userSpaceOnUse"><stop stop-color="#3455E8" stop-opacity=".36"/><stop offset=".52" stop-color="#111318" stop-opacity="0"/><stop offset="1" stop-color="#3455E8" stop-opacity=".18"/></linearGradient></defs>
 </svg>
