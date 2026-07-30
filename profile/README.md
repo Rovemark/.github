@@ -4,7 +4,7 @@
 
 **AI services for companies that want to move faster — without giving up control.**
 
-[Platform](https://rovemark.co) · [Explore services](https://rovemark.co/en) · [Public technologies](https://github.com/Rovemark) · [Talk to us](mailto:hello@rovemark.com)
+[Platform](https://rovemark.co) · [Explore services](https://rovemark.co/en) · [Public technologies](https://github.com/Rovemark) · [Talk to us](mailto:hello@rovemark.co)
 
 </div>
 
@@ -116,7 +116,7 @@ Open technology strengthens the technical foundation where transparency and audi
 | Evaluate the commercial platform | [rovemark.co](https://rovemark.co) and the relevant service page. |
 | Report an issue in a public project | The repository’s Issues tab, with a minimal reproducible example. |
 | Propose an improvement | A focused pull request with context, tests where applicable and no unrelated formatting changes. |
-| Discuss enterprise architecture | [Contact Rovemark](mailto:hello@rovemark.com) rather than opening a public issue. |
+| Discuss enterprise architecture | [Contact Rovemark](mailto:hello@rovemark.co) rather than opening a public issue. |
 
 ## For builders
 
@@ -129,7 +129,7 @@ For security-sensitive reports, integrations involving customer data or requests
 <table>
   <tr>
     <td width="50%" valign="top"><strong>Use the platform</strong><br /><br />Start with the services your team needs today, in one operating environment.<br /><br /><a href="https://rovemark.co">Visit Rovemark →</a></td>
-    <td width="50%" valign="top"><strong>Design an enterprise deployment</strong><br /><br />For deep integration, dedicated infrastructure or LogicaOS, start with an architecture conversation.<br /><br /><a href="mailto:hello@rovemark.com">Talk to the team →</a></td>
+    <td width="50%" valign="top"><strong>Design an enterprise deployment</strong><br /><br />For deep integration, dedicated infrastructure or LogicaOS, start with an architecture conversation.<br /><br /><a href="mailto:hello@rovemark.co">Talk to the team →</a></td>
   </tr>
 </table>
 
