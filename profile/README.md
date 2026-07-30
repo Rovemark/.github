@@ -63,6 +63,39 @@ Rovemark turns AI into services teams can actually operate: visibility intellige
 | Your company needs governed agents and deep integration | [LogicaOS](https://logicaos.com) |
 | You want to inspect the technology layer | [Public technologies](#public-technologies) |
 
+## One operating surface. Four different jobs.
+
+```text
+EXTERNAL SIGNALS                         COMPANY OPERATION
+
+AI answers ────────────────┐
+websites & sources ────────┼──→  ROVEMARK PLATFORM  ──→  decisions, workflows and governed agents
+customer language ─────────┘          │
+                                      ├── AI Visibility
+                                      ├── Oracle
+                                      ├── Collection
+                                      └── LogicaOS
+```
+
+The modules are intentionally different. A visibility team needs evidence about how a brand is represented. An operations team needs reliable data flows. A leadership team may need a dedicated agent organization. Rovemark connects those jobs without forcing them into one generic AI product.
+
+## Choose the right operating model
+
+| Model | Best when | What Rovemark provides |
+| --- | --- | --- |
+| **Managed platform** | A team needs to move quickly with a clear operating surface. | Hosted services, dashboards and continued module evolution. |
+| **Public technology** | A technical team wants to inspect, extend or learn from selected components. | Public repositories and auditable building blocks where they strengthen the stack. |
+| **Dedicated deployment** | The operation needs stronger isolation, integration or governance boundaries. | Architecture assessment, dedicated infrastructure and supported rollout. |
+
+## What “sovereign” means here
+
+It is an operational principle, not a slogan:
+
+- **Data boundaries are explicit.** Teams know what enters each workflow and who can access it.
+- **Access is governable.** Credentials, providers and execution rules are part of the architecture.
+- **Deployment is a choice.** Start managed; move to a dedicated boundary when the operation calls for it.
+- **Technology is legible.** Public components make parts of the foundation inspectable without shifting maintenance work to customers.
+
 ## Public technologies
 
 Open technology strengthens the technical foundation where transparency and auditability matter. It does **not** mean every commercial module is free, self-hosted or maintained as a separate repository.
@@ -74,6 +107,22 @@ Open technology strengthens the technical foundation where transparency and audi
 | [`logica-voice`](https://github.com/Rovemark/logica-voice) | Voice infrastructure for conversational systems | MIT |
 | [`LogicaProxy`](https://github.com/Rovemark/LogicaProxy) | Provider governance, traffic policy and observability | MIT |
 | [`logica-context`](https://github.com/Rovemark/logica-context) | Data, memory and application context | MIT |
+
+## A practical guide to this GitHub organization
+
+| You are here to… | Look for… |
+| --- | --- |
+| Understand a public building block | Its repository README, license and architecture notes. |
+| Evaluate the commercial platform | [rovemark.com](https://rovemark.com) and the relevant service page. |
+| Report an issue in a public project | The repository’s Issues tab, with a minimal reproducible example. |
+| Propose an improvement | A focused pull request with context, tests where applicable and no unrelated formatting changes. |
+| Discuss enterprise architecture | [Contact Rovemark](mailto:hello@rovemark.com) rather than opening a public issue. |
+
+## For builders
+
+Public repositories are places for technical collaboration. Before opening a contribution, read the repository’s license, setup notes and existing issues. Keep pull requests focused; explain the problem being solved and include validation whenever the repository supports it.
+
+For security-sensitive reports, integrations involving customer data or requests that require account access, please contact the team privately instead of publishing details in an issue.
 
 ## Work with Rovemark
 
