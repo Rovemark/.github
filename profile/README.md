@@ -115,7 +115,7 @@ Open technology strengthens the technical foundation where transparency and audi
 
 Inspired by the Wood Wide Web, CIXP asks how a discovery can reach another participant after its author goes offline. The first local lab lets you follow a signed observation across three peers, reproduce a failure and inspect the author's withdrawal.
 
-[Run the lab](https://github.com/Rovemark/cixp/releases/tag/v0.0.1) · [Explore the protocol](https://github.com/Rovemark/cixp) · [Whitepaper & manifesto (PT)](https://github.com/Rovemark/cixp/blob/main/docs/CIXP-Whitepaper-PT.pdf)
+[Run the lab](https://github.com/Rovemark/cixp/releases/tag/v0.0.1) · [Explore the protocol](https://github.com/Rovemark/cixp) · [Whitepaper and manifesto](https://github.com/Rovemark/cixp/blob/main/docs/CIXP-Whitepaper-EN.pdf) · [Guides in seven languages](https://github.com/Rovemark/cixp/tree/main/docs)
 
 ## A practical guide to this GitHub organization
 
