@@ -107,6 +107,15 @@ Open technology strengthens the technical foundation where transparency and audi
 | [`logica-voice`](https://github.com/Rovemark/logica-voice) | Voice infrastructure for conversational systems | MIT |
 | [`LogicaProxy`](https://github.com/Rovemark/LogicaProxy) | Provider governance, traffic policy and observability | MIT |
 | [`logica-context`](https://github.com/Rovemark/logica-context) | Data, memory and application context | MIT |
+| [`cixp`](https://github.com/Rovemark/cixp) | Collective Intelligence Exchange Protocol · signed experiences and peer replication | Apache-2.0 |
+
+### CIXP · The Internet of Intelligences
+
+<a href="https://github.com/Rovemark/cixp"><img src="https://raw.githubusercontent.com/Rovemark/cixp/main/assets/forest.png" width="100%" alt="CIXP — underground fungal networks connect the roots of three trees" /></a>
+
+Inspired by the Wood Wide Web, CIXP asks how a discovery can reach another participant after its author goes offline. The first local lab lets you follow a signed observation across three peers, reproduce a failure and inspect the author's withdrawal.
+
+[Run the lab](https://github.com/Rovemark/cixp/releases/tag/v0.0.1) · [Explore the protocol](https://github.com/Rovemark/cixp) · [Whitepaper & manifesto (PT)](https://github.com/Rovemark/cixp/blob/main/docs/CIXP-Whitepaper-PT.pdf)
 
 ## A practical guide to this GitHub organization
 
